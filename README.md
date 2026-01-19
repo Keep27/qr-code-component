@@ -25,7 +25,7 @@ This is my solution to the [QR code component challenge on Frontend Mentor](http
 ## Links
 
 - [Live Demo](https://keep27.github.io/qr-code-component)
-- [Solution](https://www.frontendmentor.io/solutions/your-solution-url)
+- [Solution](https://www.frontendmentor.io/solutions/qr-code-component-using-semantic-html-and-css-flexbox-nZ4sHceIth)
 - [GitHub Repo](https://github.com/Keep27/qr-code-component)
 
 ## Author
