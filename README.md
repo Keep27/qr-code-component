@@ -1,6 +1,8 @@
 # QR Code Component
 
-This is my solution to the QR code component challenge on Frontend Mentor.
+A responsive QR code card component built with HTML and CSS as my first Frontend Mentor challenge.
+
+This is my solution to the [QR code component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H).
 
 ## Screenshot
 
@@ -19,6 +21,12 @@ This is my solution to the QR code component challenge on Frontend Mentor.
 - Working with HSL colors
 - Responsive design with max-width
 - Building from design reference
+
+## Links
+
+- [Live Demo](https://keep27.github.io/qr-code-component)
+- [Solution](https://www.frontendmentor.io/solutions/your-solution-url)
+- [GitHub Repo](https://github.com/Keep27/qr-code-component)
 
 ## Author
 
